@@ -1,13 +1,12 @@
 {
   "name": "help-command",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Настраиваемая команда help для отображения списка команд.",
   "main": "index.js",
   "author": "I_Sahorok",
   "botpanel": {
     "categories": [
-      "Команды",
-      "Утилиты"
+      "Команды"
     ],
     "icon": "square-terminal",
     "settings": {
@@ -22,5 +21,9 @@
         ]
       }
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d4s4n/help-command"
   }
 }
